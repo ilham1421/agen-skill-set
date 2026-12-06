@@ -94,7 +94,7 @@ Each skill is one folder, and its supporting files must travel with `SKILL.md`. 
 
 3. Open the project in VS Code, start a new Copilot Chat, and type `/`. Select the skill, then try the example prompt from its section above.
 
-To use a skill across projects on Windows, copy its folder into `%USERPROFILE%\.copilot\skills\` instead. Compare any existing copy before replacing it. If the command doesn't appear, check the [supported skill locations](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference#_skill-locations), then run **Developer: Reload Window**.
+To use a skill across projects, copy its folder into your personal skills folder instead: `%USERPROFILE%\.copilot\skills\` on Windows, or `~/.copilot/skills/` on macOS and Linux. Compare any existing copy before replacing it. If the command doesn't appear, check the [supported skill locations](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference#_skill-locations), then run **Developer: Reload Window**.
 
 ## Credits and licenses
 
