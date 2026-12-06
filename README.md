@@ -108,4 +108,6 @@ This collection brings together work from three upstream projects. Each skill ke
 | `shadcn` | [shadcn/ui, `05e7346`](https://github.com/shadcn-ui/ui/tree/05e734641b76aec67a1bed32b0ef9fee28a02047/skills/shadcn) | [MIT](skills/shadcn/LICENSE.md) |
 | `web-perf` | [Cloudflare, `0e09df4`](https://github.com/cloudflare/skills/tree/0e09df4cdbd66350c9d4d3b07e888fc58b3d229b/skills/web-perf) | [Apache 2.0](skills/web-perf/LICENSE) |
 
+The `shadcn` folder is adapted for Copilot: its instructions check the CLI your project already has and ask before downloading packages.
+
 The illustrations are hand-written SVG files, described in [assets/README.md](assets/README.md). They animate unless your device asks for reduced motion, in which case they show a still frame.
