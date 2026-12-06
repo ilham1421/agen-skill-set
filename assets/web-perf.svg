@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="310" viewBox="0 0 880 310" role="img" aria-labelledby="wp-title wp-desc">
+  <title id="wp-title">/web-perf: a request timeline that shows why the photo is late</title>
+  <desc id="wp-desc">A page-load timeline with four requests. index.html, styles.css, and app.js load first. The photo, mug.jpg, is requested only after app.js finishes, so it becomes visible last, close to the three-second mark.</desc>
+  <style>
+    .wp-b1{stroke-dasharray:66 999;animation:wp-b1 10s linear infinite}
+    .wp-b2{stroke-dasharray:100 999;animation:wp-b2 10s linear infinite}
+    .wp-b3{stroke-dasharray:240 999;animation:wp-b3 10s linear infinite}
+    .wp-b4{stroke-dasharray:162 999;animation:wp-b4 10s linear infinite}
+    .wp-run{animation:wp-run 10s infinite}
+    .wp-n{animation:wp-n 10s infinite}
+    .wp-f{animation:wp-f 10s infinite}
+    .wp-ph{opacity:0;animation:wp-ph 10s linear infinite}
+    @keyframes wp-b1{0%,5%{stroke-dashoffset:68}13%,to{stroke-dashoffset:0}}
+    @keyframes wp-b2{0%,14%{stroke-dashoffset:102}26%,to{stroke-dashoffset:0}}
+    @keyframes wp-b3{0%,14%{stroke-dashoffset:242}40%,to{stroke-dashoffset:0}}
+    @keyframes wp-b4{0%,41%{stroke-dashoffset:164}59%,to{stroke-dashoffset:0}}
+    @keyframes wp-run{0%{opacity:0}4%,94%{opacity:1}98%,to{opacity:0}}
+    @keyframes wp-n{0%,40%{opacity:0}43%,to{opacity:1}}
+    @keyframes wp-f{0%,59%{opacity:0}62%,to{opacity:1}}
+    @keyframes wp-ph{0%,5%{opacity:0;transform:translateX(0)}6%{opacity:1}59%{opacity:1;transform:translateX(523px)}62%,to{opacity:0;transform:translateX(523px)}}
+    @media (prefers-reduced-motion:reduce){.wp-b1,.wp-b2,.wp-b3,.wp-b4,.wp-run,.wp-n,.wp-f,.wp-ph{animation:none}}
+  </style>
+  <g font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+    <rect width="880" height="310" rx="18" fill="#f8eacb"/>
+    <rect x="24" y="22" width="832" height="266" rx="13" fill="#fffdf7" stroke="#d6bd84" stroke-width="1.5"/>
+    <path d="M25 58V35a12 12 0 0 1 12-12h806a12 12 0 0 1 12 12v23z" fill="#fbf1d9"/>
+    <text x="44" y="45.5" font-size="13.5" font-weight="700" fill="#5f3a08">Page load</text>
+    <g font-size="12.5" text-anchor="middle" fill="#6b5c3c">
+      <text x="220" y="45.5">0s</text>
+      <text x="410" y="45.5">1s</text>
+      <text x="600" y="45.5">2s</text>
+      <text x="790" y="45.5">3s</text>
+    </g>
+    <path d="M220 58v218M410 58v218M600 58v218M790 58v218" fill="none" stroke="#ecdfbd" stroke-dasharray="3 5"/>
+
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#3b2c12">
+      <text x="44" y="97">index.html</text>
+      <text x="44" y="137">styles.css</text>
+      <text x="44" y="177">app.js</text>
+      <text x="44" y="217" font-weight="700" fill="#8a5210">mug.jpg</text>
+    </g>
+
+    <path d="M227 212H545" fill="none" stroke="#d5bd82" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 8"/>
+
+    <g class="wp-run">
+      <g fill="none" stroke-width="14" stroke-linecap="round">
+        <path class="wp-b1" d="M227 92H293" stroke="#cdb98c"/>
+        <path class="wp-b2" d="M313 132H413" stroke="#cdb98c"/>
+        <path class="wp-b3" d="M313 172H553" stroke="#cdb98c"/>
+        <path class="wp-b4" d="M573 212H735" stroke="#b3650f"/>
+      </g>
+      <g class="wp-n">
+        <path d="M563 184v15m-5.5-6.5 5.5 6.5 5.5-6.5" fill="none" stroke="#8a5210" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="566" y="242" font-size="13" font-weight="600" fill="#8a5210">requested after app.js finishes</text>
+      </g>
+      <g class="wp-f">
+        <path d="M743 62V226" stroke="#8a5210" stroke-width="2"/>
+        <rect x="634" y="64" width="109" height="22" rx="5" fill="#8a5210"/>
+        <text x="688.5" y="79.5" font-size="12.5" font-weight="700" text-anchor="middle" fill="#fff">photo visible</text>
+      </g>
+    </g>
+    <path class="wp-ph" d="M220 60V278" stroke="#b3650f" stroke-width="1.5" stroke-opacity=".7"/>
+
+    <path d="M44 266H74" fill="none" stroke="#c4a965" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 8"/>
+    <path d="M231 266H255" fill="none" stroke="#b3650f" stroke-width="10" stroke-linecap="round"/>
+    <g font-size="12.5" fill="#6b5c3c">
+      <text x="84" y="270">not requested yet</text>
+      <text x="270" y="270">downloading</text>
+    </g>
+  </g>
+</svg>

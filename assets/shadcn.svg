@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="310" viewBox="0 0 880 310" role="img" aria-labelledby="sh-title sh-desc">
+  <title id="sh-title">/shadcn: a dialog built from components the project already has</title>
+  <desc id="sh-desc">On the left, five component files already in the project: dialog, field, input, textarea, and button. On the right, a Write a review dialog assembled from them, with a label naming each part: DialogTitle, Field with Input, Field with Textarea, and Button.</desc>
+  <style>
+    .sh-a1{animation:sh-a1 11s infinite}
+    .sh-a2{animation:sh-a2 11s infinite}
+    .sh-a3{animation:sh-a3 11s infinite}
+    .sh-a4{animation:sh-a4 11s infinite}
+    @keyframes sh-a1{0%,5%{opacity:0}10%,93%{opacity:1}97%,to{opacity:0}}
+    @keyframes sh-a2{0%,21%{opacity:0}26%,93%{opacity:1}97%,to{opacity:0}}
+    @keyframes sh-a3{0%,37%{opacity:0}42%,93%{opacity:1}97%,to{opacity:0}}
+    @keyframes sh-a4{0%,53%{opacity:0}58%,93%{opacity:1}97%,to{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.sh-a{animation:none}}
+  </style>
+  <g font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+    <rect width="880" height="310" rx="18" fill="#ede6f9"/>
+
+    <rect x="24" y="22" width="236" height="266" rx="13" fill="#fbf9ff" stroke="#c3b5dd" stroke-width="1.5"/>
+    <path d="M40 40a3 3 0 0 1 3-3h6l3 3h9a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H43a3 3 0 0 1-3-3z" fill="#b29be0"/>
+    <text x="72" y="51.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" font-weight="700" fill="#3d2a66">components/ui</text>
+    <text x="40" y="74" font-size="12.5" fill="#5a4f73">already in your project</text>
+
+    <g fill="#f1ecfa">
+      <rect x="38" y="86" width="208" height="30" rx="8"/>
+      <rect x="38" y="124" width="208" height="30" rx="8"/>
+      <rect x="38" y="162" width="208" height="30" rx="8"/>
+      <rect x="38" y="200" width="208" height="30" rx="8"/>
+      <rect x="38" y="238" width="208" height="30" rx="8"/>
+    </g>
+    <g fill="#dccff5" stroke="#8a74b8">
+      <g class="sh-a sh-a1">
+        <rect x="38" y="86" width="208" height="30" rx="8"/>
+        <path d="M222 101l4.5 4.5 8-9" fill="none" stroke="#3d2a66" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g class="sh-a sh-a2">
+        <rect x="38" y="124" width="208" height="30" rx="8"/>
+        <path d="M222 139l4.5 4.5 8-9" fill="none" stroke="#3d2a66" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="38" y="162" width="208" height="30" rx="8"/>
+        <path d="M222 177l4.5 4.5 8-9" fill="none" stroke="#3d2a66" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g class="sh-a sh-a3">
+        <rect x="38" y="200" width="208" height="30" rx="8"/>
+        <path d="M222 215l4.5 4.5 8-9" fill="none" stroke="#3d2a66" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g class="sh-a sh-a4">
+        <rect x="38" y="238" width="208" height="30" rx="8"/>
+        <path d="M222 253l4.5 4.5 8-9" fill="none" stroke="#3d2a66" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#2d2440">
+      <text x="52" y="106">dialog.tsx</text>
+      <text x="52" y="144">field.tsx</text>
+      <text x="52" y="182">input.tsx</text>
+      <text x="52" y="220">textarea.tsx</text>
+      <text x="52" y="258">button.tsx</text>
+    </g>
+
+    <rect x="276" y="22" width="580" height="266" rx="13" fill="#ded4f0"/>
+    <rect x="319" y="47" width="300" height="226" rx="14" fill="#3d2a66" fill-opacity=".16"/>
+    <rect x="314" y="40" width="300" height="226" rx="14" fill="#fff" stroke="#cbbfe3"/>
+
+    <g class="sh-a sh-a1">
+      <text x="334" y="74" font-size="18" font-weight="700" fill="#1f1733">Write a review</text>
+      <path d="M586 62l8 8m0-8l-8 8" fill="none" stroke="#7c7194" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M614 68h26" stroke="#5b3f8c" stroke-width="1.5"/>
+      <circle cx="614" cy="68" r="4" fill="#5b3f8c"/>
+      <text x="648" y="72.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" font-weight="700" fill="#3d2a66">DialogTitle</text>
+      <text x="648" y="89" font-size="12" fill="#4f4468">a title on every dialog</text>
+    </g>
+
+    <g class="sh-a sh-a2">
+      <text x="334" y="101" font-size="12.5" font-weight="600" fill="#3a3050">Name</text>
+      <rect x="334" y="108" width="260" height="30" rx="7" fill="#fff" stroke="#cbbfe3" stroke-width="1.5"/>
+      <text x="346" y="128" font-size="13.5" fill="#1f1733">Maya R.</text>
+      <path d="M614 123h26" stroke="#5b3f8c" stroke-width="1.5"/>
+      <circle cx="614" cy="123" r="4" fill="#5b3f8c"/>
+      <text x="648" y="127.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" font-weight="700" fill="#3d2a66">Field + Input</text>
+      <text x="648" y="144" font-size="12" fill="#4f4468">form layout from Field</text>
+    </g>
+
+    <g class="sh-a sh-a3">
+      <text x="334" y="159" font-size="12.5" font-weight="600" fill="#3a3050">Your review</text>
+      <rect x="334" y="166" width="260" height="46" rx="7" fill="#fff" stroke="#cbbfe3" stroke-width="1.5"/>
+      <text x="346" y="186" font-size="13.5" fill="#1f1733">Keeps coffee warm for a full hour.</text>
+      <path d="M614 189h26" stroke="#5b3f8c" stroke-width="1.5"/>
+      <circle cx="614" cy="189" r="4" fill="#5b3f8c"/>
+      <text x="648" y="193.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" font-weight="700" fill="#3d2a66">Field + Textarea</text>
+      <text x="648" y="210" font-size="12" fill="#4f4468">same pattern, no custom divs</text>
+    </g>
+
+    <g class="sh-a sh-a4">
+      <rect x="444" y="224" width="70" height="30" rx="8" fill="#fff" stroke="#cbbfe3" stroke-width="1.5"/>
+      <text x="479" y="244" font-size="13.5" font-weight="600" text-anchor="middle" fill="#3a3050">Cancel</text>
+      <rect x="524" y="224" width="70" height="30" rx="8" fill="#5b3f8c"/>
+      <text x="559" y="244" font-size="13.5" font-weight="600" text-anchor="middle" fill="#fff">Submit</text>
+      <path d="M614 239h26" stroke="#5b3f8c" stroke-width="1.5"/>
+      <circle cx="614" cy="239" r="4" fill="#5b3f8c"/>
+      <text x="648" y="243.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" font-weight="700" fill="#3d2a66">Button</text>
+      <text x="648" y="260" font-size="12" fill="#4f4468">built-in variants first</text>
+    </g>
+  </g>
+</svg>

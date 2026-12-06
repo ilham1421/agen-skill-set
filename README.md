@@ -1,50 +1,93 @@
 # Agen Skill Set
 
-Preview a loading screen, build a review form, or find out why a product photo appears late. Each of these three tasks has its own **skill**: a set of instructions you can call by name in GitHub Copilot Chat for VS Code.
+Picture one product page. The reviews load too fast to inspect, the “Write a review” button opens nothing yet, and the main photo shows up last. This collection has one **skill** for each of those jobs: a folder of instructions you call by name in GitHub Copilot Chat for VS Code.
 
-![Three frontend tools illustrated: a component state switcher for /state-machine, a review form for /shadcn, and a request timeline for /web-perf.](assets/skill-guide.svg)
+![A product page for a stoneware mug with three numbered pins. Pin 1 marks the loading reviews panel, pin 2 marks the “Write a review” button, and pin 3 marks the product photo.](assets/product-page-map.svg)
 
-[Preview a state](#preview-an-existing-component) · [Build a component](#build-with-shadcnui) · [Diagnose a delay](#diagnose-a-slow-page) · [Install a skill](#install-and-run-a-skill)
+## One page, three jobs
 
-## Which skill fits your task?
+Each pin marks a part of the page and the skill that works on it:
 
-Take one product page: its reviews panel has a loading message, a button to write a review, and a large photo above it. The right skill depends on which part you want to work on.
+1. **Reviews panel**: [`/state-machine`](#1-see-every-state-of-a-component) puts the panel on a temporary page where you switch between loading, empty, and error on demand.
+2. **“Write a review” button**: [`/shadcn`](#2-build-the-missing-dialog) builds the dialog behind it from components your project already has.
+3. **Product photo**: [`/web-perf`](#3-find-out-why-the-photo-is-late) traces the page load to find what holds the photo back.
 
-### Preview an existing component
+Once you've picked one, [install it](#install-and-run-a-skill) in three steps.
 
-**The reviews load too fast to inspect the loading message.** Use [`/state-machine`](skills/state-machine/SKILL.md) to open the real panel on a temporary page with mock data. A switcher lets you hold one state on screen or jump to another without waiting for a request to fail.
+## 1. See every state of a component
+
+> “The reviews load before I can look at the loading message.”
+
+![A temporary page with a dark switcher that lists four states: loading, empty, error, and typical. The Reviews panel beside it changes as each state is selected.](assets/state-machine.svg)
+
+[`/state-machine`](skills/state-machine/SKILL.md) puts your real component on a temporary page inside your app and feeds it mock data. A switcher beside it holds one state on screen for as long as you need, and each state has its own link. It works on one component per run.
 
 ```text
 /state-machine Show me the states our product reviews panel already supports.
 ```
 
-**What you get:** a preview URL and a list of states the component actually supports. Missing states are flagged, not invented. Ask Copilot to remove the preview when you're done.
+What you get:
 
-### Build with shadcn/ui
+- A preview URL and a list of the states the component's code can reach
+- Arrow keys to step through the states, and `H` to hide the switcher for screenshots
+- A note for each state the design expects but the code lacks, because the skill flags gaps and doesn't invent states
+- A one-step cleanup when you ask Copilot to remove the preview
 
-**Visitors can read reviews but can't write one yet.** Use [`/shadcn`](skills/shadcn/SKILL.md) to build the dialog in the product page itself. It checks your project's `components.json` and installed components before choosing buttons, fields, and styles.
+## 2. Build the missing dialog
+
+> “Visitors can read reviews, but there's no way to write one.”
+
+![Five component files already in the project on the left. On the right, a “Write a review” dialog assembled from them, with each part labeled: DialogTitle, Field with Input, Field with Textarea, and Button.](assets/shadcn.svg)
+
+[`/shadcn`](skills/shadcn/SKILL.md) changes the interface itself. Before it writes code, it reads your project's `components.json` and installed components, so the dialog is assembled from parts you already have.
 
 ```text
 /shadcn Add a “Write a review” dialog using our existing form components.
 ```
 
-**What you get:** a code change that uses your project's UI components. The Copilot adaptation asks before downloading packages.
+What you get:
 
-### Diagnose a slow page
+- A code change built from your project's own dialog, field, and button components
+- shadcn/ui conventions applied along the way, such as a title on every dialog and `Field` components for form layout
+- A question before any download, because this Copilot adaptation asks before it fetches packages
 
-**The product title appears, but the main photo takes longer.** Give [`/web-perf`](skills/web-perf/SKILL.md) the running page. A browser trace can distinguish a late image request from a slow download or a delay after the image arrives.
+## 3. Find out why the photo is late
+
+> “The title appears right away, and the photo arrives after everything else.”
+
+![A page-load timeline with four requests. The photo, mug.jpg, is requested only after app.js finishes, so it becomes visible last.](assets/web-perf.svg)
+
+[`/web-perf`](skills/web-perf/SKILL.md) investigates a running page. With browser tracing tools connected, such as [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp), it records a page load and reads the request timeline. A trace can show whether the photo was requested late, downloaded slowly, or held back after it arrived.
 
 ```text
 /web-perf On the product page, find out why the main photo appears late.
 ```
 
-**What you get:** findings tied to browser requests or code, with suggested fixes. If tracing tools are unavailable, the skill identifies which timings it couldn't measure.
+What you get:
+
+- Findings tied to specific requests or files, with suggested fixes
+- The same audit for layout shifts, where content jumps as the page loads
+- A list of the timings it couldn't measure when tracing tools are unavailable
 
 ## Install and run a skill
 
-1. **Choose a folder.** [Download the ZIP](https://github.com/ilham1421/agen-skill-set/archive/refs/heads/main.zip), extract it, and open [skills/](skills/).
-2. **Copy the whole skill.** Place its folder in `.github/skills/` in your project. For example, the preview skill should have its instructions at `.github/skills/state-machine/SKILL.md`.
-3. **Try a prompt.** Open your project in VS Code, start a new Copilot Chat, and type `/`. Select the skill and try one of the examples above.
+Each skill is one folder, and its supporting files must travel with `SKILL.md`. These steps install a skill for one project:
+
+1. [Download the ZIP](https://github.com/ilham1421/agen-skill-set/archive/refs/heads/main.zip), extract it, and open [skills/](skills/).
+2. Copy the folder for the skill you chose into `.github/skills/` in your project:
+
+   ```text
+   your-project/
+   └── .github/
+       └── skills/
+           └── state-machine/
+               ├── SKILL.md
+               ├── switcher.md
+               ├── agents/
+               └── LICENSE
+   ```
+
+3. Open the project in VS Code, start a new Copilot Chat, and type `/`. Select the skill, then try the example prompt from its section above.
 
 To use a skill across projects on Windows, copy its folder into `%USERPROFILE%\.copilot\skills\` instead. Compare any existing copy before replacing it. If the command doesn't appear, check the [supported skill locations](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference#_skill-locations), then run **Developer: Reload Window**.
 

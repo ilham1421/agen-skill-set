@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="310" viewBox="0 0 880 310" role="img" aria-labelledby="sm-title sm-desc">
+  <title id="sm-title">/state-machine: a switcher beside the real component</title>
+  <desc id="sm-desc">A temporary page shows the Reviews panel beside a dark switcher that lists four states: loading, empty, error, and typical. The panel changes as each state is selected, and the address bar shows the matching __state value.</desc>
+  <style>
+    .sm-s{opacity:0;animation:sm-show 12s infinite}
+    .sm-s1{opacity:1}
+    .sm-s2{animation-delay:3s}.sm-s3{animation-delay:6s}.sm-s4{animation-delay:9s}
+    .sm-hl{animation:sm-move 12s cubic-bezier(.3,.7,.2,1) infinite}
+    @keyframes sm-show{0%{opacity:0}2.5%,22.5%{opacity:1}25%,to{opacity:0}}
+    @keyframes sm-move{0%,22.5%{transform:translateY(0)}25%,47.5%{transform:translateY(32px)}50%,72.5%{transform:translateY(64px)}75%,97.5%{transform:translateY(96px)}to{transform:translateY(0)}}
+    @media (prefers-reduced-motion:reduce){.sm-s,.sm-hl{animation:none}}
+  </style>
+  <g font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+    <rect width="880" height="310" rx="18" fill="#d8efe4"/>
+    <rect x="24" y="22" width="832" height="266" rx="13" fill="#fcfefd" stroke="#9cc4b1" stroke-width="1.5"/>
+    <path d="M25 58V35a12 12 0 0 1 12-12h806a12 12 0 0 1 12 12v23z" fill="#e7f3ec"/>
+    <g fill="#b7d5c5"><circle cx="46" cy="40" r="5"/><circle cx="62" cy="40" r="5"/><circle cx="78" cy="40" r="5"/></g>
+
+    <rect x="104" y="30" width="480" height="20" rx="10" fill="#fff" stroke="#c7ddd1"/>
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5">
+      <text x="118" y="44.5" fill="#5d6b70">localhost:3000/states/reviews?__state=</text>
+      <text x="118" y="44.5" class="sm-s sm-s1"><tspan fill="none">localhost:3000/states/reviews?__state=</tspan><tspan font-weight="700" fill="#1f6a4f">loading</tspan></text>
+      <text x="118" y="44.5" class="sm-s sm-s2"><tspan fill="none">localhost:3000/states/reviews?__state=</tspan><tspan font-weight="700" fill="#1f6a4f">empty</tspan></text>
+      <text x="118" y="44.5" class="sm-s sm-s3"><tspan fill="none">localhost:3000/states/reviews?__state=</tspan><tspan font-weight="700" fill="#1f6a4f">error</tspan></text>
+      <text x="118" y="44.5" class="sm-s sm-s4"><tspan fill="none">localhost:3000/states/reviews?__state=</tspan><tspan font-weight="700" fill="#1f6a4f">typical</tspan></text>
+    </g>
+
+    <g font-size="12" fill="#5d6b70">
+      <rect x="612" y="30" width="20" height="20" rx="5" fill="#fff" stroke="#b7d5c5"/>
+      <rect x="636" y="30" width="20" height="20" rx="5" fill="#fff" stroke="#b7d5c5"/>
+      <rect x="714" y="30" width="20" height="20" rx="5" fill="#fff" stroke="#b7d5c5"/>
+      <g font-weight="700" text-anchor="middle" fill="#1d2f37">
+        <text x="622" y="44.5">&#8593;</text>
+        <text x="646" y="44.5">&#8595;</text>
+        <text x="724" y="44.5">H</text>
+      </g>
+      <text x="663" y="44.5">switch</text>
+      <text x="741" y="44.5">hide</text>
+    </g>
+
+    <rect x="40" y="72" width="196" height="200" rx="10" fill="#1f2428"/>
+    <path d="M57 87l4.5 4.5L57 96" fill="none" stroke="#8b949b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="69" y="96" font-size="12" font-weight="600" letter-spacing=".5" fill="#8b949b">Data</text>
+    <g class="sm-hl">
+      <rect x="48" y="106" width="180" height="28" rx="7" fill="#353c42"/>
+      <rect x="48" y="112" width="3.5" height="16" rx="1.75" fill="#8fe0bd"/>
+    </g>
+    <g font-size="15" fill="#e6e9ec">
+      <text x="64" y="125">loading</text>
+      <text x="64" y="157">empty</text>
+      <text x="64" y="189">error</text>
+      <text x="64" y="221">typical</text>
+    </g>
+
+    <rect x="252" y="72" width="588" height="200" rx="10" fill="#fff" stroke="#d3e4da"/>
+    <text x="272" y="102" font-size="17" font-weight="700" fill="#1d2f37">Reviews</text>
+    <path d="M252 114h588" stroke="#e4eee8"/>
+
+    <g class="sm-s sm-s1">
+      <g fill="#dbe8e0">
+        <circle cx="286" cy="146" r="12"/><rect x="308" y="135" width="190" height="8" rx="4"/>
+        <circle cx="286" cy="190" r="12"/><rect x="308" y="179" width="150" height="8" rx="4"/>
+        <circle cx="286" cy="234" r="12"/><rect x="308" y="223" width="170" height="8" rx="4"/>
+      </g>
+      <g fill="#e8f1ec">
+        <rect x="308" y="149" width="400" height="8" rx="4"/>
+        <rect x="308" y="193" width="340" height="8" rx="4"/>
+        <rect x="308" y="237" width="370" height="8" rx="4"/>
+      </g>
+    </g>
+
+    <g class="sm-s sm-s2">
+      <path d="M524 138h44a8 8 0 0 1 8 8v20a8 8 0 0 1-8 8h-22l-12 11v-11h-10a8 8 0 0 1-8-8v-20a8 8 0 0 1 8-8z" fill="#eef6f1" stroke="#7fae98" stroke-width="2.2" stroke-linejoin="round"/>
+      <g fill="#7fae98"><circle cx="534" cy="156" r="2.4"/><circle cx="546" cy="156" r="2.4"/><circle cx="558" cy="156" r="2.4"/></g>
+      <text x="546" y="216" font-size="17" font-weight="700" text-anchor="middle" fill="#1d2f37">No reviews yet</text>
+      <text x="546" y="239" font-size="14" text-anchor="middle" fill="#5d6b70">Be the first to write one.</text>
+    </g>
+
+    <g class="sm-s sm-s3">
+      <path d="M546 136l21 36h-42z" fill="#fbe3da" stroke="#b4472e" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M546 149v11" stroke="#b4472e" stroke-width="2.6" stroke-linecap="round"/>
+      <circle cx="546" cy="166" r="1.7" fill="#b4472e"/>
+      <text x="546" y="202" font-size="17" font-weight="700" text-anchor="middle" fill="#1d2f37">Couldn&#8217;t load reviews</text>
+      <rect x="499" y="216" width="94" height="30" rx="8" fill="#fff" stroke="#b6c8be" stroke-width="1.5"/>
+      <text x="546" y="236" font-size="13.5" font-weight="600" text-anchor="middle" fill="#1d2f37">Try again</text>
+    </g>
+
+    <g class="sm-s sm-s4">
+      <circle cx="286" cy="146" r="12" fill="#2f7d5f"/>
+      <circle cx="286" cy="190" r="12" fill="#6a4aa5"/>
+      <circle cx="286" cy="234" r="12" fill="#a8640f"/>
+      <g font-size="12" font-weight="700" text-anchor="middle" fill="#fff">
+        <text x="286" y="150.5">M</text>
+        <text x="286" y="194.5">S</text>
+        <text x="286" y="238.5">L</text>
+      </g>
+      <g font-size="14" font-weight="700" fill="#1d2f37">
+        <text x="308" y="143">Maya R.</text>
+        <text x="308" y="187">Sam K.</text>
+        <text x="308" y="231">Lina T.</text>
+      </g>
+      <g font-size="13" text-anchor="end" fill="#c2850f">
+        <text x="820" y="143">&#9733;&#9733;&#9733;&#9733;&#9733;</text>
+        <text x="820" y="187">&#9733;&#9733;&#9733;&#9733;&#9734;</text>
+        <text x="820" y="231">&#9733;&#9733;&#9733;&#9733;&#9733;</text>
+      </g>
+      <g font-size="13.5" fill="#4d5b60">
+        <text x="308" y="161">Keeps coffee warm for a full hour.</text>
+        <text x="308" y="205">The handle is a bit small for my hand.</text>
+        <text x="308" y="249">Arrived a day early and well packed.</text>
+      </g>
+    </g>
+  </g>
+</svg>
