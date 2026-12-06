@@ -73,7 +73,12 @@ What you get:
 
 Each skill is one folder, and its supporting files must travel with `SKILL.md`. You need GitHub Copilot Chat in VS Code, and [Use Agent Skills in VS Code](https://code.visualstudio.com/docs/agent-customization/agent-skills) explains how it loads skills. These steps install a skill for one project:
 
-1. [Download the ZIP](https://github.com/ilham1421/agen-skill-set/archive/refs/heads/main.zip), extract it, and open [skills/](skills/).
+1. [Download the ZIP](https://github.com/ilham1421/agen-skill-set/archive/refs/heads/main.zip), extract it, and open [skills/](skills/). If you use Git, clone the repository instead:
+
+   ```bash
+   git clone https://github.com/ilham1421/agen-skill-set.git
+   ```
+
 2. Copy the folder for the skill you chose into `.github/skills/` in your project:
 
    ```text
