@@ -91,6 +91,13 @@ What you get:
 - The same audit for layout shifts, where content jumps as the page loads
 - A list of the timings it couldn't measure when tracing tools are unavailable
 
+<details>
+<summary>More about <code>/web-perf</code></summary>
+
+- **Before you run it**: give it a page it can open, such as a local dev server URL or a public address. Measured timings also need browser tracing tools.
+
+</details>
+
 ## Install and run a skill
 
 Each skill is one folder, and its supporting files must travel with `SKILL.md`. You need GitHub Copilot Chat in VS Code, and [Use Agent Skills in VS Code](https://code.visualstudio.com/docs/agent-customization/agent-skills) explains how it loads skills. These steps install a skill for one project:
