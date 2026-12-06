@@ -62,6 +62,13 @@ What you get:
 - shadcn/ui conventions applied along the way, such as a title on every dialog and `Field` components for form layout
 - A question before any download, because this Copilot adaptation asks before it fetches packages
 
+<details>
+<summary>More about <code>/shadcn</code></summary>
+
+- **Before you run it**: the skill is meant for a project that already uses shadcn/ui. It reads `components.json` to learn your setup.
+
+</details>
+
 ## 3. Find out why the photo is late
 
 > “The title appears right away, and the photo arrives after everything else.”
