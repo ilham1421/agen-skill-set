@@ -38,6 +38,9 @@ What you get:
 
 - **Before you run it**: you need an app you can run locally. The preview is a temporary route inside that app, so you open it through your dev server.
 - **Good to know**: Copilot never starts this skill on its own, so call it by name. It leaves your component untouched and asks first when a state can only be reached by editing it.
+- **More prompts to try**:
+  - `/state-machine Show the billing card as an owner and as a member.`
+  - `/state-machine Show the audit log table with enough rows to paginate.`
 
 </details>
 
