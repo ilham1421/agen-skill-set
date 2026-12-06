@@ -33,6 +33,13 @@ What you get:
 - A note for each state the design expects but the code lacks, because the skill flags gaps and doesn't invent states
 - A one-step cleanup when you ask Copilot to remove the preview
 
+<details>
+<summary>More about <code>/state-machine</code></summary>
+
+- **Before you run it**: you need an app you can run locally. The preview is a temporary route inside that app, so you open it through your dev server.
+
+</details>
+
 ## 2. Build the missing dialog
 
 > “Visitors can read reviews, but there's no way to write one.”
