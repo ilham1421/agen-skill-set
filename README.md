@@ -66,6 +66,7 @@ What you get:
 <summary>More about <code>/shadcn</code></summary>
 
 - **Before you run it**: the skill is meant for a project that already uses shadcn/ui. It reads `components.json` to learn your setup.
+- **Good to know**: it reaches for what you have first. That means existing components before custom markup, built-in variants before custom styles, and semantic colors such as `bg-primary` over raw values such as `bg-blue-500`.
 
 </details>
 
