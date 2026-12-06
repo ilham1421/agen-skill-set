@@ -96,6 +96,8 @@ Each skill is one folder, and its supporting files must travel with `SKILL.md`. 
 
 To use a skill across projects, copy its folder into your personal skills folder instead: `%USERPROFILE%\.copilot\skills\` on Windows, or `~/.copilot/skills/` on macOS and Linux. Compare any existing copy before replacing it. If the command doesn't appear, check the [supported skill locations](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference#_skill-locations), then run **Developer: Reload Window**.
 
+To update a skill, replace its folder with a newer copy. To remove one, delete its folder. The [credits table](#credits-and-licenses) links the upstream revision each skill came from.
+
 ## Credits and licenses
 
 This collection brings together work from three upstream projects. Each skill keeps its original license.
