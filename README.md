@@ -96,6 +96,9 @@ What you get:
 
 - **Before you run it**: give it a page it can open, such as a local dev server URL or a public address. Measured timings also need browser tracing tools.
 - **Good to know**: it looks up current thresholds before it quotes a number, and it tells you when a page is already fast. For a site whose code you don't have, it reports what the browser shows and skips the code review.
+- **More prompts to try**:
+  - `/web-perf Find what makes the layout jump when the promo banner loads.`
+  - `/web-perf Check whether any script on the home page blocks the first paint.`
 
 </details>
 
