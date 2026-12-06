@@ -95,6 +95,7 @@ What you get:
 <summary>More about <code>/web-perf</code></summary>
 
 - **Before you run it**: give it a page it can open, such as a local dev server URL or a public address. Measured timings also need browser tracing tools.
+- **Good to know**: it looks up current thresholds before it quotes a number, and it tells you when a page is already fast. For a site whose code you don't have, it reports what the browser shows and skips the code review.
 
 </details>
 
