@@ -1,0 +1,6 @@
+# Keep this repository's own docs and illustrations on LF line endings.
+# Files under skills/<name>/ stay exactly as their upstream projects ship them.
+/*.md text eol=lf
+/assets/*.md text eol=lf
+/assets/*.svg text eol=lf
+/skills/README.md text eol=lf
