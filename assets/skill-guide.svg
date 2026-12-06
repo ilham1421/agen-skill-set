@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="222" viewBox="0 0 900 222" role="img" aria-labelledby="title desc">
+  <title id="title">Three ways to work on a product page</title>
+  <desc id="desc">Preview shows a loading state beside a state switcher. Build shows a review dialog. Diagnose shows a browser request timeline. Each panel names the skill to use.</desc>
+  <g font-family="system-ui, sans-serif" fill="#192d35">
+    <rect width="900" height="222" rx="16" fill="#182e37"/>
+    <rect x="8" y="8" width="288" height="206" rx="10" fill="#d8efe4"/>
+    <rect x="306" y="8" width="288" height="206" rx="10" fill="#ede6f9"/>
+    <rect x="604" y="8" width="288" height="206" rx="10" fill="#f8eacb"/>
+    <g font-size="24" font-weight="700">
+      <text x="28" y="44">Preview</text>
+      <text x="326" y="44">Build</text>
+      <text x="624" y="44">Diagnose</text>
+    </g>
+    <g transform="translate(28 60)">
+      <rect width="248" height="98" rx="8" fill="#f8fcf9" stroke="#8ab39f"/>
+      <path d="M88 0v98" stroke="#b3ccbe"/>
+      <rect x="6" y="9" width="76" height="24" rx="5" fill="#23644d"/>
+      <g font-size="13">
+        <text x="15" y="26" fill="white">Loading</text>
+        <text x="15" y="54">Empty</text>
+        <text x="15" y="81">Error</text>
+      </g>
+      <g fill="#b4cebf">
+        <circle cx="111" cy="27" r="8"/>
+        <rect x="128" y="23" width="69" height="8" rx="4"/>
+        <rect x="103" y="49" width="128" height="8" rx="4"/>
+        <rect x="103" y="68" width="89" height="8" rx="4"/>
+      </g>
+    </g>
+    <g transform="translate(326 60)">
+      <rect width="248" height="98" rx="8" fill="#faf7fe" stroke="#b0a0c8"/>
+      <text x="14" y="24" font-size="15" font-weight="600">Write a review</text>
+      <path d="m225 13 8 8m0-8-8 8" fill="none" stroke="#746588" stroke-width="2" stroke-linecap="round"/>
+      <rect x="14" y="34" width="220" height="24" rx="4" fill="white" stroke="#b0a0c8"/>
+      <rect x="24" y="42" width="2" height="10" fill="#655081"/>
+      <rect x="172" y="66" width="62" height="24" rx="5" fill="#655081"/>
+      <text x="203" y="83" font-size="13" text-anchor="middle" fill="white">Submit</text>
+    </g>
+    <g transform="translate(624 60)">
+      <rect width="248" height="98" rx="8" fill="#fffcf4" stroke="#c6ad76"/>
+      <path d="M76 9v80m49-80v80m49-80v80m49-80v80" fill="none" stroke="#e8dbc0" stroke-dasharray="3 4"/>
+      <g font-size="13">
+        <text x="12" y="27">HTML</text>
+        <text x="12" y="53">Script</text>
+        <text x="12" y="79">Photo</text>
+      </g>
+      <g stroke-width="8" stroke-linecap="round">
+        <path d="M77 23h37m4 26h34" stroke="#b5a381"/>
+        <path d="M158 75h66" stroke="#965916"/>
+      </g>
+    </g>
+    <g font-family="monospace" font-size="20" font-weight="600">
+      <text x="28" y="193" fill="#225b47">/state-machine</text>
+      <text x="326" y="193" fill="#624781">/shadcn</text>
+      <text x="624" y="193" fill="#87500f">/web-perf</text>
+    </g>
+  </g>
+</svg>

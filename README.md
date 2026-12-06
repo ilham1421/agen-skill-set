@@ -1,50 +1,50 @@
 # Agen Skill Set
 
-Three skills for frontend developers who use GitHub Copilot in VS Code. A *skill* is a folder of instructions and supporting files that teaches Copilot how to handle a particular task. You can copy one into your project and call it by name in chat.
+Preview a loading screen, build a review form, or find out why a product photo appears late. Each of these three tasks has its own **skill**: a set of instructions you can call by name in GitHub Copilot Chat for VS Code.
+
+![Three frontend tools illustrated: a component state switcher for /state-machine, a review form for /shadcn, and a request timeline for /web-perf.](assets/skill-guide.svg)
+
+[Preview a state](#preview-an-existing-component) · [Build a component](#build-with-shadcnui) · [Diagnose a delay](#diagnose-a-slow-page) · [Install a skill](#install-and-run-a-skill)
 
 ## Which skill fits your task?
 
-| If you want to… | Choose |
-| --- | --- |
-| See what a component looks like when data is missing or a request fails | [`/state-machine`](#preview-an-existing-component) |
-| Build or fix part of an interface that uses shadcn/ui | [`/shadcn`](#build-with-shadcnui) |
-| Find out what makes a running page slow or causes its layout to jump | [`/web-perf`](#diagnose-a-slow-page) |
+Take one product page: its reviews panel has a loading message, a button to write a review, and a large photo above it. The right skill depends on which part you want to work on.
 
 ### Preview an existing component
 
-Use [`/state-machine`](skills/state-machine/SKILL.md) when a component already exists but a particular state is hard to see on demand. For example, a reviews panel might load too fast for you to inspect its loading message.
+**The reviews load too fast to inspect the loading message.** Use [`/state-machine`](skills/state-machine/SKILL.md) to open the real panel on a temporary page with mock data. A switcher lets you hold one state on screen or jump to another without waiting for a request to fail.
 
 ```text
 /state-machine Show me the states our product reviews panel already supports.
 ```
 
-You get a temporary page inside your app with the real component, mock data, and a switcher. You can hold the loading state on screen or switch straight to an error. If the component has no error state, the skill flags the gap rather than inventing one. When you're done, ask it to remove the preview.
+**What you get:** a preview URL and a list of states the component actually supports. Missing states are flagged, not invented. Ask Copilot to remove the preview when you're done.
 
 ### Build with shadcn/ui
 
-Use [`/shadcn`](skills/shadcn/SKILL.md) when you want to change the interface itself. It reads your project's `components.json`, installed components, and package configuration so the change uses the conventions already in your code.
+**Visitors can read reviews but can't write one yet.** Use [`/shadcn`](skills/shadcn/SKILL.md) to build the dialog in the product page itself. It checks your project's `components.json` and installed components before choosing buttons, fields, and styles.
 
 ```text
 /shadcn Add a “Write a review” dialog using our existing form components.
 ```
 
-For that request, the result is a change to your product page: a dialog built from the project's buttons, fields, and dialog components. This Copilot adaptation checks what's installed first and asks before downloading packages.
+**What you get:** a code change that uses your project's UI components. The Copilot adaptation asks before downloading packages.
 
 ### Diagnose a slow page
 
-Use [`/web-perf`](skills/web-perf/SKILL.md) when the interface works but visitors wait for content or see it move as the page loads. Give it a running page and a symptom you can reproduce.
+**The product title appears, but the main photo takes longer.** Give [`/web-perf`](skills/web-perf/SKILL.md) the running page. A browser trace can distinguish a late image request from a slow download or a delay after the image arrives.
 
 ```text
 /web-perf On the product page, find out why the main photo appears late.
 ```
 
-With browser tracing tools, Copilot can compare when the browser requested the image, when it finished downloading, and when it appeared. You get findings and suggested fixes based on that evidence. Without a trace, it can still inspect available code or network requests, but it should tell you which timings it couldn't measure.
+**What you get:** findings tied to browser requests or code, with suggested fixes. If tracing tools are unavailable, the skill identifies which timings it couldn't measure.
 
 ## Install and run a skill
 
-1. [Download the ZIP](https://github.com/ilham1421/agen-skill-set/archive/refs/heads/main.zip), extract it, and open the [skills folder](skills/).
-2. Copy the **entire folder for the skill you chose** into `.github/skills/` in your project. Create the destination if needed. For example, the preview skill's entry point should be `.github/skills/state-machine/SKILL.md`.
-3. Open your project in VS Code and start a new Copilot Chat. Type `/`, select the skill, and describe the component or page you want it to work on.
+1. **Choose a folder.** [Download the ZIP](https://github.com/ilham1421/agen-skill-set/archive/refs/heads/main.zip), extract it, and open [skills/](skills/).
+2. **Copy the whole skill.** Place its folder in `.github/skills/` in your project. For example, the preview skill should have its instructions at `.github/skills/state-machine/SKILL.md`.
+3. **Try a prompt.** Open your project in VS Code, start a new Copilot Chat, and type `/`. Select the skill and try one of the examples above.
 
 To use a skill across projects on Windows, copy its folder into `%USERPROFILE%\.copilot\skills\` instead. Compare any existing copy before replacing it. If the command doesn't appear, check the [supported skill locations](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference#_skill-locations), then run **Developer: Reload Window**.
 
